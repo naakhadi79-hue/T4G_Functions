@@ -1,0 +1,15 @@
+# T4G_functions
+
+This project contains a JavaScript function that checks the gender of the user.
+
+## Features
+- Prompts the user to enter "Male" or "Female"
+- Displays a message:
+  - "You are a girl! 👧🏽" if Female
+  - "You are a boy! 👦🏾" if Male
+- Handles invalid input gracefully
+
+## How to Run
+1. Open `index.html` in your browser.
+2. Click the button and enter your gender.
+3. See the response displayed on the page.
